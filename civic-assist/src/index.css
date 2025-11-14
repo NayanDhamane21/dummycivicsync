@@ -1,0 +1,55 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.pb-5 {
+  padding-bottom: 5rem; /* space for footer */
+}
+
+.main-content {
+  padding-top: 60px; /* match your navbar height */
+}
+
+/* Optional: if your navbar height is larger */
+@media (min-width: 768px) {
+  .main-content {
+    padding-top: 70px;
+  }
+}
+/* 🌎 Global Hover Effect: Size Increase Only */
+
+/* Apply smooth transitions to everything you hover */
+a,
+button,
+.card,
+.nav-link,
+i,
+svg {
+  transition: transform 0.25s ease-in-out;
+}
+
+/* Hover effect — only scale */
+a:hover,
+button:hover,
+.card:hover,
+.nav-link:hover,
+i:hover,
+svg:hover {
+  transform: scale(1.05); /* Slight size increase */
+}
+
+/* Optional: Keep text and icon colors unchanged */
+a,
+.nav-link,
+button,
+.card {
+  color: inherit !important;
+  text-decoration: none;
+  background: inherit;
+}
+
+/* Prevent image blur or overflow while scaling */
+.card {
+  overflow: hidden;
+}

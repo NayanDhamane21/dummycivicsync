@@ -1,0 +1,23 @@
+body {
+  background-color: #121212;
+}
+
+.admin-dashboard {
+  color: white;
+  font-family: "Poppins", sans-serif;
+}
+
+.summary-card {
+  transition: 0.3s;
+}
+.summary-card:hover {
+  transform: translateY(-3px);
+}
+
+.chart-card {
+  min-height: 300px;
+}
+
+.progress {
+  background-color: #333;
+}

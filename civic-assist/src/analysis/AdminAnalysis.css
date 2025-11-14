@@ -1,0 +1,16 @@
+body {
+  background-color: #121212;
+}
+
+.analysis-page {
+  font-family: "Poppins", sans-serif;
+}
+
+.chart-box {
+  transition: 0.3s ease;
+}
+
+.chart-box:hover {
+  transform: translateY(-3px);
+  background-color: #1b1b1b;
+}
